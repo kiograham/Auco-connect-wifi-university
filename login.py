@@ -5,7 +5,7 @@ cfg = json.load(open("config.json"))
 URL = cfg.get("login_url", "http://ypbpi.hotspot/login")
 
 def octal_to_bytes(s):
-    # ubah '\174\336' jadi bytes
+    # ubah '\174\336' jadi bytess
     return bytes(int(m, 8) for m in re.findall(r"\\([0-7]{3})", s))
 
 page = urllib.request.urlopen(URL, timeout=10).read().decode("latin-1")
